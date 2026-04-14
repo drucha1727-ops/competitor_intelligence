@@ -1,0 +1,6 @@
+streamlit
+pandas
+google-play-scraper
+python-dotenv
+requests
+reportlab
